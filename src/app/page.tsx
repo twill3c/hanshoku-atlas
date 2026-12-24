@@ -35,7 +35,7 @@ const PRESETS = [
   },
   {
     label: "東海道五十三次 川崎",
-    url: "https://images.metmuseum.org/CRDImages/as/web-large/DP121290.jpg",
+    url: "https://images.metmuseum.org/CRDImages/as/web-large/DP122774.jpg",
     note: "広重 / Met JP3443",
   },
 ];
